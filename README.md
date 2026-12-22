@@ -10,7 +10,7 @@
 
 Код и анализ подготовлены с помощью ChatGPT.
 
-[Открыть исследование в Google Colab](https://colab.research.google.com/github/artdunaev21-netizen/wages-russia-2000-2023/blob/main/wages.ipynb)
+[Открыть приложение Streamlit](https://wages-russia-2000-2023-artdunaev21.streamlit.app) · [Открыть исследование в Google Colab](https://colab.research.google.com/github/artdunaev21-netizen/wages-russia-2000-2023/blob/main/wages.ipynb)
 
 ## Запуск приложения
 
